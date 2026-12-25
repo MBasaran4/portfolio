@@ -11,6 +11,7 @@ export const featuredProjects: Project[] = [
     category: "Web Application",
     technologies: ["TypeScript", "Node.js", "WebSocket", "HTML/CSS", "GitHub Actions"],
     githubUrl: "https://github.com/MBasaran4/masaport-portfolio",
+    liveUrl: "https://masaport.onrender.com/",
     isFeatured: true,
     status: "In Development",
     highlights: [
