@@ -2,8 +2,29 @@ import { Project } from "@/types";
 
 export const featuredProjects: Project[] = [
   {
-    id: "hesapkitap",
+    id: "masaport",
     number: "01",
+    title: "MasaPort",
+    subtitle: "Real-time Multiplayer Browser Game Platform",
+    description: "A modular platform for online and shared-device tabletop games and tactical football simulation.",
+    longDescription: "MasaPort combines tabletop strategy and tactical football in a unified browser experience. Built with TypeScript and a Node.js WebSocket server, it supports private online rooms, server-side move validation and shared-device play. The public portfolio edition is independently runnable with fictional football data and generic assets.",
+    category: "Web Application",
+    technologies: ["TypeScript", "Node.js", "WebSocket", "HTML/CSS", "GitHub Actions"],
+    githubUrl: "https://github.com/MBasaran4/masaport-portfolio",
+    isFeatured: true,
+    status: "In Development",
+    highlights: [
+      "Property Empire: property trading, auctions and isometric board",
+      "5v5 auctions and 11v11 tactical football draft and simulation",
+      "101 Okey and custom Japon Okeyi",
+      "Real-time room synchronization and session recovery",
+      "Automated rule, engine and multiplayer regression tests",
+    ],
+    visualType: "masaport",
+  },
+  {
+    id: "hesapkitap",
+    number: "02",
     title: "HesapKitap",
     subtitle: "Modular Useful Calculation Utilities Web Platform",
     description:
@@ -27,7 +48,7 @@ export const featuredProjects: Project[] = [
   },
   {
     id: "agentverge",
-    number: "02",
+    number: "03",
     title: "AgentVerge",
     subtitle: "AI Agent Security, Evaluation & Reliability Framework",
     description:
@@ -51,7 +72,7 @@ export const featuredProjects: Project[] = [
   },
   {
     id: "car-sound-fault-detection",
-    number: "03",
+    number: "04",
     title: "Car Sound Fault Detection",
     subtitle: "Acoustic ML Analysis for Vehicle Mechanical Fault Diagnostics",
     description:

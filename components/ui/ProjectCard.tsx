@@ -63,6 +63,8 @@ export function ProjectCard({
             badgeText={dict?.previewBadge}
             schematicText={dict?.previewSchematic}
             illustrativeText={dict?.illustrativePreview}
+            screenshotBadge={dict?.screenshotBadge}
+            screenshotCaption={dict?.screenshotCaption}
           />
         </div>
 

@@ -71,7 +71,7 @@ export const trDictionary: Dictionary = {
     sectionNum: "02",
     sectionTitle: "Öne Çıkan Projeler",
     sectionSubtitle:
-      "Web mimarileri, yapay zeka test sistemleri ve akustik sinyal işleme odaklı seçkin mühendislik projeleri.",
+      "Gerçek zamanlı oyunlar, web uygulamaları, yapay zekâ değerlendirme ve akustik sinyal işleme odaklı mühendislik projeleri.",
     statusCompleted: "Tamamlandı",
     statusInDev: "Geliştirme Aşamasında",
     statusResearch: "Araştırma Projesi",
@@ -80,7 +80,21 @@ export const trDictionary: Dictionary = {
     previewBadge: "Teknik Önizleme",
     previewSchematic: "Mimari Şema",
     illustrativePreview: "Temsili Önizleme",
+    screenshotBadge: "Oyun Önizlemesi",
+    screenshotCaption: "Portfolyo sürümünden gerçek ekran görüntüsü",
     items: {
+      masaport: {
+        subtitle: "Gerçek Zamanlı Çok Oyunculu Tarayıcı Oyun Platformu",
+        description: "Çevrimiçi ve aynı cihazda oynanabilen masa oyunlarıyla taktiksel futbol simülasyonunu birleştiren modüler platform.",
+        longDescription: "MasaPort, masa oyunlarını ve taktiksel futbolu ortak bir tarayıcı deneyiminde buluşturur. TypeScript ve Node.js WebSocket sunucusuyla özel çevrimiçi odalar, sunucu tarafında hamle doğrulama ve aynı cihazda oyun desteği sunar. Herkese açık portfolyo sürümü kurgusal futbol verileri ve genel oyun varlıklarıyla bağımsız çalışabilir.",
+        highlights: [
+          "Property Empire: mülk ticareti, müzayede ve izometrik tahta",
+          "5v5 müzayede, 11v11 kadro seçimi ve taktiksel maç simülasyonu",
+          "101 Okey ve özgün Japon Okeyi",
+          "Gerçek zamanlı oda senkronizasyonu ve oturum kurtarma",
+          "Oyun kuralları, motor ve çok oyunculu regresyon testleri",
+        ],
+      },
       hesapkitap: {
         subtitle: "Modüler ve Kullanışlı Web Hesaplama Araçları Platformu",
         description:

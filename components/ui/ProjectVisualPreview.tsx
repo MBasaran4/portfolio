@@ -1,12 +1,15 @@
 import * as React from "react";
+import Image from "next/image";
 import { Layers, Activity, Binary, Terminal } from "lucide-react";
 
 interface ProjectVisualPreviewProps {
-  type: "code" | "architecture" | "signal";
+  type: "code" | "architecture" | "signal" | "masaport";
   title: string;
   badgeText?: string;
   schematicText?: string;
   illustrativeText?: string;
+  screenshotBadge?: string;
+  screenshotCaption?: string;
 }
 
 export function ProjectVisualPreview({
@@ -15,6 +18,8 @@ export function ProjectVisualPreview({
   badgeText = "Technical Preview",
   schematicText = "Architectural Schematic",
   illustrativeText = "Illustrative Preview",
+  screenshotBadge = "Game Preview",
+  screenshotCaption = "Actual portfolio edition screenshot",
 }: ProjectVisualPreviewProps) {
   return (
     <div className="w-full h-full min-h-[260px] sm:min-h-[320px] rounded-sm bg-[#0d121c] border border-[rgba(6,182,212,0.15)] flex flex-col justify-between p-4 sm:p-6 relative overflow-hidden font-mono select-none group">
@@ -32,12 +37,23 @@ export function ProjectVisualPreview({
           </span>
         </div>
         <span className="text-[10px] text-[#06b6d4] tracking-widest uppercase bg-[rgba(6,182,212,0.08)] px-2 py-0.5 rounded border border-[rgba(6,182,212,0.2)]">
-          {badgeText}
+          {type === "masaport" ? screenshotBadge : badgeText}
         </span>
       </div>
 
       {/* Center Graphic based on project type */}
       <div className="my-auto py-6 flex flex-col items-center justify-center z-10">
+        {type === "masaport" && (
+          <Image
+            src="/projects/masaport-hub.png"
+            alt={`MasaPort — ${screenshotCaption}`}
+            width={1920}
+            height={1080}
+            sizes="(max-width: 1023px) 90vw, 500px"
+            className="w-full h-auto rounded border border-[rgba(6,182,212,0.15)]"
+          />
+        )}
+
         {type === "code" && (
           <div className="w-full max-w-sm space-y-2 text-[11px] text-[#94a3b8] leading-relaxed bg-[#090b10]/90 p-4 rounded border border-[rgba(6,182,212,0.1)]">
             <div className="flex items-center gap-2 text-[#06b6d4] pb-1 border-b border-[rgba(255,255,255,0.04)]">
@@ -121,8 +137,14 @@ export function ProjectVisualPreview({
 
       {/* Footer disclaimer */}
       <div className="pt-2 border-t border-[rgba(255,255,255,0.04)] flex items-center justify-between text-[10px] text-[#64748b] z-10">
-        <span>{schematicText}</span>
-        <span>{illustrativeText}</span>
+        {type === "masaport" ? (
+          <span>{screenshotCaption}</span>
+        ) : (
+          <>
+            <span>{schematicText}</span>
+            <span>{illustrativeText}</span>
+          </>
+        )}
       </div>
     </div>
   );

@@ -71,7 +71,15 @@ export interface Dictionary {
     previewBadge: string;
     previewSchematic: string;
     illustrativePreview: string;
+    screenshotBadge: string;
+    screenshotCaption: string;
     items: {
+      masaport: {
+        subtitle: string;
+        description: string;
+        longDescription: string;
+        highlights: string[];
+      };
       hesapkitap: {
         subtitle: string;
         description: string;

@@ -71,7 +71,7 @@ export const enDictionary: Dictionary = {
     sectionNum: "02",
     sectionTitle: "Featured Projects",
     sectionSubtitle:
-      "A curated selection of engineering endeavors spanning web architectures, AI evaluation harnesses, and acoustic signal processing.",
+      "A curated selection of engineering projects spanning real-time games, web applications, AI evaluation, and acoustic signal processing.",
     statusCompleted: "Completed",
     statusInDev: "In Development",
     statusResearch: "Research Project",
@@ -80,7 +80,21 @@ export const enDictionary: Dictionary = {
     previewBadge: "Technical Preview",
     previewSchematic: "Architectural Schematic",
     illustrativePreview: "Illustrative Preview",
+    screenshotBadge: "Game Preview",
+    screenshotCaption: "Actual portfolio edition screenshot",
     items: {
+      masaport: {
+        subtitle: "Real-time Multiplayer Browser Game Platform",
+        description: "A modular platform for online and shared-device tabletop games and tactical football simulation.",
+        longDescription: "MasaPort combines tabletop strategy and tactical football in a unified browser experience. Built with TypeScript and a Node.js WebSocket server, it supports private online rooms, server-side move validation and shared-device play. The public portfolio edition is independently runnable with fictional football data and generic assets.",
+        highlights: [
+          "Property Empire: property trading, auctions and isometric board",
+          "5v5 auctions and 11v11 tactical football draft and simulation",
+          "101 Okey and custom Japon Okeyi",
+          "Real-time room synchronization and session recovery",
+          "Automated rule, engine and multiplayer regression tests",
+        ],
+      },
       hesapkitap: {
         subtitle: "Modular Useful Calculation Utilities Web Platform",
         description:

@@ -12,7 +12,7 @@ export interface Project {
   isFeatured: boolean;
   status: "Completed" | "In Development" | "Research Project";
   highlights: string[];
-  visualType: "code" | "architecture" | "signal";
+  visualType: "code" | "architecture" | "signal" | "masaport";
 }
 
 export interface ExperienceItem {

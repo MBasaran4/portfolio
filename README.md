@@ -10,7 +10,7 @@ A modern, premium, minimalist personal developer portfolio engineered with **Nex
 
 This portfolio introduces Mücahit Başaran's work across software engineering, modern web applications, artificial intelligence, and developer tooling. It answers three essential questions instantly:
 1. **Who is this engineer?** (Computer Engineer & Software Developer, ÇAKÜ 2026).
-2. **What have they built?** (HesapKitap, AgentVerge, Car Sound Fault Detection, open source GitHub repositories).
+2. **What have they built?** (MasaPort, HesapKitap, AgentVerge, Car Sound Fault Detection, public GitHub repositories).
 3. **How do I connect?** (Copy email with clipboard feedback, LinkedIn, GitHub, CV download).
 
 ---
@@ -19,14 +19,14 @@ This portfolio introduces Mücahit Başaran's work across software engineering, 
 
 - **Turkish & English (i18n)**: Full bilingual support via `/tr` and `/en` static routes with active language switcher in the navbar. Preserves active section anchors on switch.
 - **Strict Authenticity**: Zero fabricated statistics, fake user counts, or fake reviews.
-- **Factually Honest Previews**: Neutral vector architectural schematics rather than fake screenshots.
+- **Factually Honest Previews**: Actual project screenshots where available, otherwise clearly labeled technical schematics.
 - **Independent Project Links**: Distinct `[GitHub ↗]` and `[Live Demo ↗]` action buttons that only appear when genuine URLs are configured (no placeholder text, no broken links).
 - **Single Contact Navigation**: Clean, balanced navbar layout with zero duplicate navigation targets.
 - **Reactive Living Background**: Subtle Canvas 2D particle/neural network field behind content that gently reacts to cursor motion with smooth inertia and soft ambient glow (calibrated to ~6–8% visual intensity).
 - **Next.js App Router Architecture**: Over 80% Server Components with minimal client islands (`Lenis` smooth scroll, `ReactiveBackground`, `CopyEmail`, `Navbar` drawer).
 - **Resilient GitHub Integration**: Server-side fetch with 1-hour ISR caching (`revalidate: 3600`). Gracefully falls back to a clean setup guide if `GITHUB_USERNAME` is unconfigured, and handles rate-limits gracefully.
 - **Graceful CV Management**: Checks `/public/cv/` for `mucahit_basaran_cv.pdf`. If pending, disables the button with an informative tooltip instead of serving broken 404 links.
-- **WCAG Accessibility & Performance**: Fully honors `prefers-reduced-motion` in animations and smooth scrolling, visible focus indicators, semantic HTML landmarks, and zero raster image transfer overhead.
+- **WCAG Accessibility & Performance**: Fully honors `prefers-reduced-motion` in animations and smooth scrolling, visible focus indicators, semantic HTML landmarks, and optimized project screenshots.
 - **SEO & Structured Data**: Built-in OpenGraph cards, Twitter cards, `proxy.ts`, `robots.ts`, `sitemap.ts`, and Schema.org `Person` JSON-LD structured data for both locales.
 
 ---
@@ -43,7 +43,7 @@ This portfolio introduces Mücahit Başaran's work across software engineering, 
 ### Data & i18n Architecture
 - `lib/i18n/`: Typed dictionary system (`tr.ts`, `en.ts`) providing full translations.
 - `data/personal.ts`: Central personal identity and social profile configuration.
-- `data/projects.ts`: Typed records for featured projects (HesapKitap, AgentVerge, Car Sound Fault Detection).
+- `data/projects.ts`: Typed records for featured projects (MasaPort, HesapKitap, AgentVerge, Car Sound Fault Detection).
 - `data/experience.ts`: Internship timelines and academic credentials.
 - `data/skills.ts`: Categorized technical competencies (no arbitrary percentage bars).
 - `lib/github.ts`: Server-side cached GitHub REST API client.
