@@ -71,8 +71,8 @@ export interface Dictionary {
     previewBadge: string;
     previewSchematic: string;
     illustrativePreview: string;
-    screenshotBadge: string;
-    screenshotCaption: string;
+    gamePreviewBadge: string;
+    gamePreviewCaption: string;
     items: {
       masaport: {
         subtitle: string;

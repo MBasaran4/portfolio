@@ -80,8 +80,8 @@ export const trDictionary: Dictionary = {
     previewBadge: "Teknik Önizleme",
     previewSchematic: "Mimari Şema",
     illustrativePreview: "Temsili Önizleme",
-    screenshotBadge: "Oyun Önizlemesi",
-    screenshotCaption: "Portfolyo sürümünden gerçek ekran görüntüsü",
+    gamePreviewBadge: "Oyun Önizlemesi",
+    gamePreviewCaption: "Temsili oyun çizimi",
     items: {
       masaport: {
         subtitle: "Gerçek Zamanlı Çok Oyunculu Tarayıcı Oyun Platformu",

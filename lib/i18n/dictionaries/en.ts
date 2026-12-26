@@ -80,8 +80,8 @@ export const enDictionary: Dictionary = {
     previewBadge: "Technical Preview",
     previewSchematic: "Architectural Schematic",
     illustrativePreview: "Illustrative Preview",
-    screenshotBadge: "Game Preview",
-    screenshotCaption: "Actual portfolio edition screenshot",
+    gamePreviewBadge: "Game Preview",
+    gamePreviewCaption: "Illustrative game preview",
     items: {
       masaport: {
         subtitle: "Real-time Multiplayer Browser Game Platform",
