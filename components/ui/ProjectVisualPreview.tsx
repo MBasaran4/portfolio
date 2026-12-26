@@ -52,49 +52,68 @@ export function ProjectVisualPreview({
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
           >
-            {/* An abstract tabletop, not a screenshot of any particular game. */}
-            <path d="M185 12 350 93 185 178 20 93Z" stroke="#06b6d4" strokeOpacity=".12" strokeDasharray="4 6" />
-            <path d="M185 30 332 101 185 180 38 101Z" fill="#090b10" stroke="#14b8a6" strokeOpacity=".35" />
-            <path d="M38 93 185 168 332 93v8l-147 79L38 101Z" fill="#142e29" stroke="#d8b477" strokeOpacity=".75" />
-            <path d="M185 22 332 93 185 168 38 93Z" fill="#18342e" stroke="#d8b477" strokeWidth="1.7" strokeLinejoin="round" />
-            <path d="m111 57 147 72m0-72-147 72M75 75l147 74m0-109L75 112m220-37-147 74m0-109 147 72" stroke="#a8d7cb" strokeOpacity=".21" strokeWidth="1" />
-            <path d="M185 35 304 93 185 155 66 93Z" stroke="#d8b477" strokeOpacity=".36" strokeDasharray="4 5" />
-            {/* Property towers */}
-            <path d="m94 89 19-9 18 9-18 10Z" fill="#d8b477" fillOpacity=".95" />
-            <path d="M94 89v22l19 10V99Zm37 0v22l-18 10V99Z" fill="#39685a" stroke="#d8b477" strokeOpacity=".52" />
-            <path d="m116 65 19-9 18 9-18 10Z" fill="#f1d9a8" />
-            <path d="M116 65v34l19 10V75Z" fill="#416e5e" stroke="#d8b477" strokeOpacity=".55" />
-            <path d="M153 65v34l-18 10V75Z" fill="#285146" stroke="#d8b477" strokeOpacity=".55" />
-            <path d="m121 78 8 4m-8 4 8 4m-8 4 8 4m11-17 8-4m-8 12 8-4m-8 12 8-4" stroke="#d8b477" strokeOpacity=".75" strokeWidth="1.5" />
-            {/* Tile games */}
-            <g transform="translate(238 64) rotate(-18)">
-              <rect x="0" y="3" width="25" height="35" rx="3" fill="#97703d" />
-              <rect width="25" height="35" rx="3" fill="#f4e8cc" stroke="#d8b477" />
-              <path d="M8 9h9l-7 15" stroke="#9b5345" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
+{/* Isometric game system: dark blueprint surfaces and portfolio-native accents. */}
+            <path d="M185 13 351 94 185 181 19 94Z" stroke="#06b6d4" strokeOpacity=".18" strokeDasharray="3 6" />
+            <path d="M185 34 337 108 185 189 33 108Z" fill="#090b10" stroke="#06b6d4" strokeOpacity=".35" />
+            <path d="M33 98 185 178 337 98v10l-152 81L33 108Z" fill="#101e2e" stroke="#06b6d4" strokeOpacity=".6" strokeLinejoin="round" />
+            <path d="M185 24 337 98 185 178 33 98Z" fill="#122331" stroke="#06b6d4" strokeWidth="1.6" strokeLinejoin="round" />
+            <path d="M185 38 310 98 185 164 60 98Z" stroke="#06b6d4" strokeOpacity=".35" strokeDasharray="4 4" />
+            <path d="m71 79 152 80m-114-98 152 79m-114-97 152 79m-152-79L71 118m114-94L33 98m190-55L109 139m152-78-114 97m152-79-114 99" stroke="#38bdf8" strokeOpacity=".12" strokeWidth="1" />
+            {/* Four connection points suggest a shared multiplayer table, not a product screenshot. */}
+            <g stroke="#06b6d4" strokeWidth="1.1" strokeLinecap="round">
+              <path d="M185 24V12m152 86h18m-170 80v18M33 98H15" strokeDasharray="2 3" strokeOpacity=".7" />
+              <g fill="#0d121c">
+                <circle cx="185" cy="9" r="4" /><circle cx="358" cy="98" r="4" />
+                <circle cx="185" cy="200" r="4" /><circle cx="12" cy="98" r="4" />
+              </g>
+              <g fill="#00f5d4" stroke="none">
+                <circle cx="185" cy="9" r="1.7" /><circle cx="358" cy="98" r="1.7" />
+                <circle cx="185" cy="200" r="1.7" /><circle cx="12" cy="98" r="1.7" />
+              </g>
             </g>
-            <g transform="translate(264 72) rotate(12)">
-              <rect x="0" y="3" width="25" height="35" rx="3" fill="#97703d" />
-              <rect width="25" height="35" rx="3" fill="#f4e8cc" stroke="#d8b477" />
-              <path d="M8 9h9l-7 15" stroke="#335979" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
+            {/* Property towers — two unfolded wireframe volumes. */}
+            <g stroke="#06b6d4" strokeLinejoin="round" strokeWidth="1.25">
+              <path d="m89 89 19-10 19 10-19 10Z" fill="#1c394a" />
+              <path d="M89 89v29l19 10V99Z" fill="#132739" />
+              <path d="M127 89v29l-19 10V99Z" fill="#10202e" />
+              <path d="m112 61 21-11 22 11-22 12Z" fill="#214657" stroke="#00f5d4" />
+              <path d="M112 61v46l21 11V73Z" fill="#153245" />
+              <path d="M155 61v46l-22 11V73Z" fill="#112633" />
+              <path d="m94 101 9 5m-9 4 9 5m14-43 10 5m-10 6 10 5m-10 6 10 5m12-22 10-5m-10 16 10-5m-10 16 10-5" stroke="#00f5d4" strokeOpacity=".66" strokeWidth="1.35" />
             </g>
-            {/* A die and a pawn for tabletop play. */}
-            <g stroke="#d8b477" strokeLinejoin="round">
-              <path d="m159 113 21-11 21 11-21 12Z" fill="#f4e8cc" />
-              <path d="M159 113v21l21 12v-21Z" fill="#c6ab7c" />
-              <path d="M201 113v21l-21 12v-21Z" fill="#9f8050" />
+            {/* Paired Okey tiles in the same navy/cyan blueprint language. */}
+            <g transform="translate(235 60) rotate(-17)" stroke="#06b6d4" strokeWidth="1.3">
+              <rect x="0" y="3" width="26" height="37" rx="3" fill="#101d2b" />
+              <rect width="26" height="37" rx="3" fill="#173244" />
+              <path d="M8 9h10L10 25" stroke="#00f5d4" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+              <circle cx="13" cy="30" r="1.35" fill="#00f5d4" stroke="none" />
             </g>
-            <g fill="#284b40">
-              <circle cx="180" cy="113" r="2.3" />
-              <circle cx="166" cy="124" r="2" /><circle cx="174" cy="135" r="2" />
-              <circle cx="190" cy="127" r="2" />
+            <g transform="translate(265 71) rotate(12)" stroke="#06b6d4" strokeWidth="1.3">
+              <rect x="0" y="3" width="26" height="37" rx="3" fill="#101d2b" />
+              <rect width="26" height="37" rx="3" fill="#173244" />
+              <path d="M8 9h10L10 25" stroke="#38bdf8" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+              <circle cx="13" cy="30" r="1.35" fill="#38bdf8" stroke="none" />
             </g>
-            <g transform="translate(227 117)">
-              <ellipse cx="0" cy="20" rx="17" ry="7" fill="#10151b" fillOpacity=".8" />
-              <path d="M-12 17Q-11 9-4 2v-6h8v6q7 7 8 15Q0 26-12 17Z" fill="#70a49a" stroke="#a8d7cb" strokeWidth="1.2" />
-              <circle cy="-8" r="7" fill="#a8d7cb" stroke="#d3e5d5" strokeWidth="1.2" />
+            {/* Die and player piece: cool dimensional edges instead of gold illustrations. */}
+            <g stroke="#06b6d4" strokeWidth="1.25" strokeLinejoin="round">
+              <path d="m157 113 22-12 22 12-22 13Z" fill="#214253" stroke="#00f5d4" />
+              <path d="M157 113v24l22 12v-23Z" fill="#153244" />
+              <path d="M201 113v24l-22 12v-23Z" fill="#0f2432" />
             </g>
-            {/* Small technical registration marks echo the portfolio's other previews. */}
+            <g fill="#00f5d4">
+              <circle cx="179" cy="113" r="2.2" />
+              <circle cx="164" cy="124" r="1.9" /><circle cx="173" cy="136" r="1.9" />
+              <circle cx="190" cy="132" r="1.9" />
+            </g>
+            <g transform="translate(230 117)" stroke="#06b6d4" strokeWidth="1.25">
+              <ellipse cx="0" cy="21" rx="17" ry="7" fill="#0d121c" strokeOpacity=".46" />
+              <path d="M-13 17Q-12 9-4 2v-6h8v6q8 7 9 15Q0 26-13 17Z" fill="#16394b" />
+              <circle cy="-8" r="7.5" fill="#23485a" stroke="#00f5d4" />
+              <path d="M-10 17Q0 23 10 17" stroke="#00f5d4" strokeOpacity=".6" />
+            </g>
+            {/* Registration marks, matching the other technical previews. */}
             <path d="M25 28h15m-15 0v15m320-15h-15m15 0v15M25 182h15m-15 0v-15m320 15h-15m15 0v-15" stroke="#06b6d4" strokeOpacity=".42" strokeWidth="1.1" strokeLinecap="round" />
+
           </svg>
         )}
 
